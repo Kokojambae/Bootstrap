@@ -1,0 +1,71 @@
+body{
+    background-color: black;
+width: 100%;
+min-height: 100vh;
+background-size: cover;
+background-position: center;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    gap: 700px;
+}
+header h4{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+}
+header p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+nav ul li{
+    background-color: black;
+    cursor: pointer;
+}
+.bootstrap{
+    width: 700px;
+    height: 500px;
+    margin: 90px auto 0 auto;
+}
+.accordion{
+    background-color: black;
+}
+.accordion-item
+{
+    background-color: rgb(146, 146, 251);
+}
+strong
+{
+    color: rgb(0, 0, 255);
+}
+#carouselExampleCaptions 
+{
+    width: 700px;
+    height: 500px; 
+    border-radius: 40px;
+            border: 2px solid #8a27c3;     
+    box-shadow: 0 0 20px #bd4aff, 0 0 40px #cf7cff; /* свечение */
+    transition: 0.3s;
+}
+#carouselExampleCaptions .carousel-item img 
+{
+    width: 100%;
+    height: 500px;    
+    object-fit: cover; 
+}
+.carousel-caption h4 
+{
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    text-shadow: 
+        0 0 10px #bd4aff,
+        0 0 20px #cf7cff,
+        0 0 30px #cf7cff;
+    animation: glow 2.5s ease-in-out infinite alternate;
+}
